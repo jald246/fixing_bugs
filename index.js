@@ -10,6 +10,7 @@ Instructions:
 */
 let message = "Hello, World!";
     console.log(message); // Closed the parentheses 
+    
 //console.log(message; // SyntaxError: Unexpected token ';'
 
 // 2. ReferenceError: myVariable is not defined
@@ -35,7 +36,8 @@ Instructions:
     * If you need to use the variable greeting, then use it as a variable, not a function.
 */
 const greeting = "Hello";
-    console.log(greeting); // 
+    console.log(greeting); // called for variable 'greeting' by using console.log
+
 // TypeError: greeting is not a function
 
 // 4. TypeError: Cannot read property 'property' of undefined
@@ -50,6 +52,7 @@ const obj = {
     property: 'James'
 }
 console.log(obj.property); // Defined what the propery was within the defined 'obj' variable
+
 // TypeError: Cannot read property 'property' of undefined
 
 // 5. Incorrect Object Concatenation
@@ -65,7 +68,8 @@ const user = {
     age: 30,
 };
 
-    console.log("User info:", user.name, user.age); //
+    console.log("User info:", user.name, user.age); // Added what to call for within the 'user' variable, i.e name & age
+
 // Output: User info: [object Object]
 
 // 6. Casting Failure (Incorrect Type Conversion)
@@ -80,5 +84,6 @@ Instructions:
 function addNum(num1, num2) {
     console.log(num1 + num2);
 } 
-    addNum(10, 5); // Changed to a function and assigned numbers
+    addNum(10, 5); // Changed to a function and assigned numbers to be added
+
     // "105"
